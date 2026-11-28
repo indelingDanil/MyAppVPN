@@ -13,7 +13,7 @@ All notable changes to [MyAppVPN](README.md), newest first. APKs for every versi
 - **More link parameters:** VLESS encryption (ML-KEM), `pcs`, `ech` and others. VLESS and Trojan servers without encryption are skipped — the new Xray refuses them.
 - **Subscriptions:** User-Agent fallback when a server won't serve the app, a custom User-Agent, and an empty subscription now says why.
 - **"Developer report"** (Settings, and on Home when something's wrong): a ~30 s self-test without keys, server addresses or visited sites.
-- **Routing databases** (geoip/geosite) update weekly, on Wi-Fi only. **DPI bypass** now also works in Auto and for XHTTP servers.
+- **Routing databases** (geoip/geosite) update weekly, on Wi-Fi only.
 - **Privacy note:** alongside DoH the app sends plain DNS queries to 8.8.8.8 and 77.88.8.8 through the VPN server (not via your ISP); their answers are used only when DoH fails. The server's owner can see them. Not added if you set your own plain DNS servers.
 
 ## v2.3.0 — 2026-11-22
