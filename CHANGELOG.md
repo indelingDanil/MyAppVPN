@@ -7,9 +7,11 @@ All notable changes to [MyAppVPN](README.md), newest first. APKs for every versi
 - **Xray-core 26.11.9** — security update and support for newer server parameters.
 - **"Connected but no internet" fixed:** DNS queries several servers at once, skips a stalled one and answers from cache while the network recovers; "Connected" is shown only after sites actually open, otherwise the app says "Connected, but no internet". The check that cut off internet on some Android 10 phones is off there.
 - **Wi-Fi ↔ mobile handover** no longer breaks the connection or marks working servers as dead.
-- **Faster connect:** Auto pins a recently working server right away instead of trying dead ones by ping; new sites no longer stall for a couple of seconds.
+- **New Auto server selection:** a server that already worked on this network (Wi-Fi and mobile remembered separately) is used at once; otherwise servers are tested in waves of 6 with a 64 KB transfer (catches servers that pass a ping but stall on real traffic), with "checked N of M" on screen. Order follows the subscription (best first, at most two per IP), a server that failed is skipped only on that network, a failed pool moves on to the next servers, and if nothing works the app says so, retries later and offers "Retry now". New sites no longer stall for a couple of seconds.
+- **Better free subscription:** servers more likely to work in Russia come first — port 443, Russian whitelisted networks, checked from inside Russia; blocked hosters and suspicious settings go to the bottom, duplicate IPs removed.
 - **OpenFlux: notifications are back** (Telegram, VK, TikTok…): Google push goes direct, bypassing the OpenFlux exit.
-- **Smarter Auto:** sticks to a stable server; if every check fails at once, traffic still goes through a fallback instead of being dropped. A server with broken settings no longer takes down the whole list — it is found and sidelined, the rest keep working.
+- **A server with broken settings** no longer takes down the whole list — it is found and sidelined, the rest keep working.
+- **DPI bypass (TLS fragmentation)** now applies only to plain-TLS servers; REALITY isn't affected.
 - **"Russian apps without VPN"** (Settings → Apps & network, off by default): banks, Gosuslugi, Yandex, marketplaces and Russian sites go direct. Detected apps can be unticked one by one; browsers are unticked by default (Russian sites in them go direct anyway).
 - **`trojan://` and `ss://` links** (Shadowsocks incl. 2022) and **Xray JSON subscriptions** (the format Happ and Remnawave panels serve).
 - **More link parameters:** VLESS encryption (ML-KEM), `pcs`, `ech` and others. VLESS and Trojan servers without encryption are skipped — the new Xray refuses them.
