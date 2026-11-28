@@ -7,7 +7,7 @@ All notable changes to [MyAppVPN](README.md), newest first. APKs for every versi
 - **Xray-core 26.11.9** — security update and support for newer server parameters.
 - **"Connected but no internet" fixed:** DNS queries several servers at once, skips a stalled one and answers from cache while the network recovers; "Connected" is shown only after sites actually open, otherwise the app says "Connected, but no internet". The check that cut off internet on some Android 10 phones is off there.
 - **Wi-Fi ↔ mobile handover** no longer breaks the connection or marks working servers as dead.
-- **Smarter Auto:** sticks to a stable server; if every check fails at once, traffic still goes through a fallback instead of being dropped.
+- **Smarter Auto:** sticks to a stable server; if every check fails at once, traffic still goes through a fallback instead of being dropped. A server with broken settings no longer takes down the whole list — it is found and sidelined, the rest keep working.
 - **"Russian apps without VPN"** (Settings → Apps & network, off by default): banks, Gosuslugi, Yandex, marketplaces and Russian sites go direct. Detected apps can be unticked one by one; browsers are unticked by default (Russian sites in them go direct anyway).
 - **`trojan://` and `ss://` links** (Shadowsocks incl. 2022) and **Xray JSON subscriptions** (the format Happ and Remnawave panels serve).
 - **More link parameters:** VLESS encryption (ML-KEM), `pcs`, `ech` and others. VLESS and Trojan servers without encryption are skipped — the new Xray refuses them.
