@@ -151,7 +151,7 @@
       },
       {
         "q": "Қандай протоколдар қолдау табады?",
-        "a": "Xray-core арқылы TCP, WebSocket, gRPC, HTTPUpgrade, XHTTP және mKCP үстінен REALITY немесе TLS қолданатын VLESS. Сонымен қатар OpenFlux — веб-хостингтегі өз шығу нүктеңізбен жұмыс істейтін бөлек режим."
+        "a": "Xray-core арқылы TCP, WebSocket, gRPC, HTTPUpgrade, XHTTP және mKCP үстінен REALITY немесе TLS қолданатын VLESS, сондай-ақ Hysteria2, Trojan және Shadowsocks. Жазылымдар сілтемелер тізімі немесе Xray JSON (Happ / Remnawave форматы) болуы мүмкін. Сонымен қатар OpenFlux — веб-хостингтегі өз шығу нүктеңізбен жұмыс істейтін бөлек режим."
       },
       {
         "q": "Қолданба деректер жинай ма?",

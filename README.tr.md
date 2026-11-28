@@ -44,6 +44,8 @@ Uygulamanın arayüzü Rusçadır; telefonun sistem dili İngilizceyse İngilizc
 - **Bölünmüş tünelleme (split tunneling)** — VPN dışında kalacak uygulamaları seçin veya ters "Only selected via VPN / Только выбранные через VPN" modunu kullanın.
 - **Özel DNS** — Cloudflare, Google, Quad9, AdGuard, Yandex veya kendi sunucunuz (DoH / düz); sorgular tünel üzerinden gider.
 - **DPI atlatma (TLS parçalama)** — isteğe bağlı ayar, varsayılan olarak kapalı.
+- **Protokoller:** VLESS (REALITY / TLS), Hysteria2, Trojan, Shadowsocks; abonelikler bağlantı listesi ya da Xray JSON (Happ / Remnawave biçimi) olabilir.
+- **"Rus uygulamaları VPN'siz"** — tek anahtar: bankalar, Gosuslugi, Yandex, pazaryerleri ve Rus siteleri doğrudan gider; varsayılan olarak kapalı, uygulamalar tek tek işaretten çıkarılabilir.
 - **OpenFlux (Beta)** — sıradan web hostingi üzerinde kendi çıkışınız, `openflux://` bağlantıları ve bağlantı tanılama.
 - **Hotspot paylaşımı** — HTTP proxy ve parola korumalı SOCKS5, adım adım kılavuzla.
 - **Kill switch**, **Always-on VPN** ve telefon açılışında otomatik bağlanma; kendi aboneliklerinizi Settings → Subscriptions (Настройки → Подписки) bölümünden ekleyebilirsiniz.

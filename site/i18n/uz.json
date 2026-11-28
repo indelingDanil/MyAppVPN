@@ -151,7 +151,7 @@
       },
       {
         "q": "Qaysi protokollar qoʻllab-quvvatlanadi?",
-        "a": "Xray-core orqali TCP, WebSocket, gRPC, HTTPUpgrade, XHTTP va mKCP ustidan REALITY yoki TLS bilan VLESS. Bundan tashqari OpenFlux — veb-xostingdagi oʻz chiqish nuqtangiz bilan ishlaydigan alohida rejim."
+        "a": "Xray-core orqali TCP, WebSocket, gRPC, HTTPUpgrade, XHTTP va mKCP ustidan REALITY yoki TLS bilan VLESS, shuningdek Hysteria2, Trojan va Shadowsocks. Obunalar havolalar roʻyxati yoki Xray JSON (Happ / Remnawave formati) boʻlishi mumkin. Bundan tashqari OpenFlux — veb-xostingdagi oʻz chiqish nuqtangiz bilan ishlaydigan alohida rejim."
       },
       {
         "q": "Ilova maʼlumot yigʻadimi?",

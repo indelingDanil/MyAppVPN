@@ -42,6 +42,8 @@ A personal open-source project: not a startup, no investors, no telemetry. 30,00
 - **Split tunneling** — choose apps that bypass the VPN, or use the inverse "Only selected via VPN" mode.
 - **Custom DNS** — Cloudflare, Google, Quad9, AdGuard, Yandex or your own (DoH / plain); queries go through the tunnel.
 - **DPI bypass (TLS fragmentation)** — optional setting, off by default.
+- **Protocols:** VLESS (REALITY / TLS), Hysteria2, Trojan, Shadowsocks; subscriptions as link lists or Xray JSON (Happ / Remnawave format).
+- **"Russian apps without VPN"** — one switch: banks, Gosuslugi, Yandex, marketplaces and Russian sites go direct; off by default, apps can be unticked one by one.
 - **OpenFlux (Beta)** — your own exit on ordinary web hosting, `openflux://` links, connection diagnostics.
 - **Hotspot sharing** — HTTP proxy and password-protected SOCKS5, with a step-by-step guide.
 - **Kill switch**, **Always-on VPN** and auto-connect on boot; add your own subscriptions in Settings → Subscriptions.

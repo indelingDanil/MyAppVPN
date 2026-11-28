@@ -151,7 +151,7 @@
       },
       {
         "q": "支持哪些协议？",
-        "a": "通过 Xray-core 支持 VLESS（REALITY 或 TLS），传输方式包括 TCP、WebSocket、gRPC、HTTPUpgrade、XHTTP 和 mKCP。另有 OpenFlux，一种在网站主机上使用自建出口的独立模式。"
+        "a": "通过 Xray-core 支持 VLESS（REALITY 或 TLS，传输方式包括 TCP、WebSocket、gRPC、HTTPUpgrade、XHTTP 和 mKCP）、Hysteria2、Trojan 和 Shadowsocks。订阅可以是链接列表，也可以是 Xray JSON（Happ / Remnawave 格式）。另有 OpenFlux，一种在网站主机上使用自建出口的独立模式。"
       },
       {
         "q": "会收集数据吗？",

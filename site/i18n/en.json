@@ -151,7 +151,7 @@
       },
       {
         "q": "Which protocols are supported?",
-        "a": "VLESS with REALITY or TLS over TCP, WebSocket, gRPC, HTTPUpgrade, XHTTP and mKCP, via Xray-core. Plus OpenFlux, a separate mode with your own exit on web hosting."
+        "a": "VLESS (REALITY or TLS) over TCP, WebSocket, gRPC, HTTPUpgrade, XHTTP and mKCP, Hysteria2, Trojan and Shadowsocks, via Xray-core. Subscriptions can be link lists or Xray JSON (Happ / Remnawave format). Plus OpenFlux, a separate mode with your own exit on web hosting."
       },
       {
         "q": "Does it collect any data?",

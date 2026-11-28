@@ -2,6 +2,20 @@
 
 All notable changes to [MyAppVPN](README.md), newest first. APKs for every version are on the [Releases](https://github.com/indelingDanil/MyAppVPN/releases) page.
 
+## v2.4.0 — 2026-11-28
+
+- **Xray-core 26.11.9** — security update and support for newer server parameters.
+- **"Connected but no internet" fixed:** DNS queries several servers at once, skips a stalled one and answers from cache while the network recovers; "Connected" is shown only after sites actually open, otherwise the app says "Connected, but no internet". The check that cut off internet on some Android 10 phones is off there.
+- **Wi-Fi ↔ mobile handover** no longer breaks the connection or marks working servers as dead.
+- **Smarter Auto:** sticks to a stable server; if every check fails at once, traffic still goes through a fallback instead of being dropped.
+- **"Russian apps without VPN"** (Settings → Apps & network, off by default): banks, Gosuslugi, Yandex, marketplaces and Russian sites go direct. Detected apps can be unticked one by one; browsers are unticked by default (Russian sites in them go direct anyway).
+- **`trojan://` and `ss://` links** (Shadowsocks incl. 2022) and **Xray JSON subscriptions** (the format Happ and Remnawave panels serve).
+- **More link parameters:** VLESS encryption (ML-KEM), `pcs`, `ech` and others. VLESS and Trojan servers without encryption are skipped — the new Xray refuses them.
+- **Subscriptions:** User-Agent fallback when a server won't serve the app, a custom User-Agent, and an empty subscription now says why.
+- **"Developer report"** (Settings, and on Home when something's wrong): a ~30 s self-test without keys, server addresses or visited sites.
+- **Routing databases** (geoip/geosite) update weekly, on Wi-Fi only. **DPI bypass** now also works in Auto and for XHTTP servers.
+- **Privacy note:** alongside DoH the app sends plain DNS queries to 8.8.8.8 and 77.88.8.8 through the VPN server (not via your ISP); their answers are used only when DoH fails. The server's owner can see them. Not added if you set your own plain DNS servers.
+
 ## v2.3.0 — 2026-11-22
 
 - **Hysteria2** servers (`hysteria2://`, `hy2://`) from subscriptions: Auto, manual pick, seamless switching. QUIC/UDP — where UDP is blocked they fail their check and Auto picks VLESS.

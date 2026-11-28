@@ -151,7 +151,7 @@
       },
       {
         "q": "Какие протоколы поддерживаются?",
-        "a": "VLESS с REALITY или TLS поверх TCP, WebSocket, gRPC, HTTPUpgrade, XHTTP и mKCP — через Xray-core. Плюс OpenFlux — отдельный режим со своим выходом на веб-хостинге."
+        "a": "VLESS (REALITY или TLS) поверх TCP, WebSocket, gRPC, HTTPUpgrade, XHTTP и mKCP, Hysteria2, Trojan и Shadowsocks — через Xray-core. Подписки — списком ссылок или в формате Xray JSON (как у Happ / Remnawave). Плюс OpenFlux — отдельный режим со своим выходом на веб-хостинге."
       },
       {
         "q": "Приложение собирает данные?",

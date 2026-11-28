@@ -151,7 +151,7 @@
       },
       {
         "q": "از چه پروتکل‌هایی پشتیبانی می‌کند؟",
-        "a": "VLESS با REALITY یا TLS روی TCP، WebSocket، gRPC، HTTPUpgrade، XHTTP و mKCP، از طریق Xray-core. به‌علاوه OpenFlux، یک حالت جداگانه با خروجی شخصی روی هاست وب."
+        "a": "VLESS (REALITY یا TLS) روی TCP، WebSocket، gRPC، HTTPUpgrade، XHTTP و mKCP، و همچنین Hysteria2، Trojan و Shadowsocks، از طریق Xray-core. اشتراک‌ها می‌توانند فهرست لینک یا Xray JSON (قالب Happ / Remnawave) باشند. به‌علاوه OpenFlux، یک حالت جداگانه با خروجی شخصی روی هاست وب."
       },
       {
         "q": "آیا داده‌ای جمع‌آوری می‌کند؟",

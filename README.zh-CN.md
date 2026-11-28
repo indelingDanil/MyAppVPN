@@ -44,6 +44,8 @@ MyAppVPN 是一款 Android 上的 Xray / VLESS 客户端。只需点一下按钮
 - **分应用代理（Split tunneling）** —— 选择不走 VPN 的应用，或使用反向模式“Only selected via VPN / Только выбранные через VPN”。
 - **自定义 DNS** —— Cloudflare、Google、Quad9、AdGuard、Yandex 或你自己的服务器（DoH / 普通），查询经由隧道发送。
 - **DPI 绕过（TLS 分片）** —— 可选设置，默认关闭。
+- **协议：** VLESS（REALITY / TLS）、Hysteria2、Trojan、Shadowsocks；订阅可以是链接列表或 Xray JSON（Happ / Remnawave 格式）。
+- **“俄罗斯应用不走 VPN”** —— 一个开关：银行、Gosuslugi、Yandex、电商平台和俄罗斯网站直连；默认关闭，可逐个取消勾选应用。
 - **OpenFlux（Beta）** —— 在普通网页主机上的自建出口，支持 `openflux://` 链接和连接诊断。
 - **热点共享** —— HTTP 代理和带密码的 SOCKS5，附分步说明。
 - **Kill switch**、**Always-on VPN** 及开机自动连接；可在 Settings → Subscriptions (Настройки → Подписки) 中添加你自己的订阅。

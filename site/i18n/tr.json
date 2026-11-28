@@ -151,7 +151,7 @@
       },
       {
         "q": "Hangi protokoller destekleniyor?",
-        "a": "Xray-core üzerinden TCP, WebSocket, gRPC, HTTPUpgrade, XHTTP ve mKCP ile REALITY veya TLS kullanan VLESS. Ayrıca web hostingde kendi çıkış noktanızı kullanan ayrı bir mod olan OpenFlux."
+        "a": "Xray-core üzerinden TCP, WebSocket, gRPC, HTTPUpgrade, XHTTP ve mKCP ile REALITY veya TLS kullanan VLESS, ayrıca Hysteria2, Trojan ve Shadowsocks. Abonelikler bağlantı listesi ya da Xray JSON (Happ / Remnawave biçimi) olabilir. Ayrıca web hostingde kendi çıkış noktanızı kullanan ayrı bir mod olan OpenFlux."
       },
       {
         "q": "Veri topluyor mu?",

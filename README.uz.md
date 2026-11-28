@@ -44,6 +44,8 @@ Ilova interfeysi rus tilida (telefonning tizim tili ingliz tili boʻlsa — ingl
 - **Ajratilgan tunnel (split tunneling)** — VPN’ni chetlab oʻtadigan ilovalarni tanlang yoki teskari rejim — «Только выбранные через VPN»dan foydalaning.
 - **Oʻz DNS’ingiz** — Cloudflare, Google, Quad9, AdGuard, Yandex yoki oʻz serveringiz (DoH / oddiy), soʻrovlar tunnel orqali oʻtadi.
 - **DPI’ni chetlab oʻtish (TLS fragmentatsiyasi)** — qoʻshimcha sozlama, sukut boʻyicha oʻchirilgan.
+- **Protokollar:** VLESS (REALITY / TLS), Hysteria2, Trojan, Shadowsocks; obunalar — havolalar roʻyxati yoki Xray JSON (Happ / Remnawave formati).
+- **«Rus ilovalari VPN’siz»** — bitta tugma: banklar, Gosuslugi, Yandex, marketpleyslar va rus saytlari toʻgʻridan-toʻgʻri ishlaydi; sukut boʻyicha oʻchirilgan, ilovalarni birma-bir belgidan chiqarish mumkin.
 - **OpenFlux (Beta)** — oddiy veb-xostingdagi oʻz chiqish nuqtangiz, `openflux://` havolalari va ulanish diagnostikasi.
 - **Hotspot orqali tarqatish** — HTTP-proksi va parolli SOCKS5, bosqichma-bosqich yoʻriqnoma bilan.
 - **Kill switch**, **Always-on VPN** va telefon yonganda avtomatik ulanish; oʻz obunalaringizni Настройки → Подписки boʻlimida qoʻshishingiz mumkin.
